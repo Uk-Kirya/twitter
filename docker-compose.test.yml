@@ -1,0 +1,37 @@
+name: twitter-tests
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: twitter_test
+      POSTGRES_USER: runner
+      POSTGRES_PASSWORD: test_password
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "runner", "-d", "twitter_test", "-h", "127.0.0.1"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      timeout: 3s
+      retries: 10
+
+  tests:
+    build:
+      context: .
+      target: development
+    environment:
+      TEST_DATABASE_URL: postgresql+psycopg://runner:test_password@db/twitter_test
+      REDIS_URL: redis://redis:6379/15
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy

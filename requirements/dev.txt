@@ -1,0 +1,134 @@
+alembic==1.20.1
+    # via -r requirements/base.txt
+annotated-doc==0.0.7
+    # via
+    #   -r requirements/base.txt
+    #   fastapi
+annotated-types==0.8.0
+    # via
+    #   -r requirements/base.txt
+    #   pydantic
+anyio==4.16.0
+    # via
+    #   -r requirements/base.txt
+    #   fastapi
+    #   httpx2
+    #   starlette
+click==8.5.1
+    # via
+    #   -r requirements/base.txt
+    #   uvicorn
+coverage==7.18.0
+    # via pytest-cov
+fastapi==0.168.2
+    # via
+    #   -r requirements/base.txt
+    #   fastapi-offline
+fastapi-offline==1.7.7
+    # via -r requirements/base.txt
+h11==0.16.0
+    # via
+    #   -r requirements/base.txt
+    #   httpcore2
+    #   uvicorn
+httpcore2==2.18.1
+    # via httpx2
+httpx2==2.18.1
+    # via -r requirements/dev.in
+idna==3.22
+    # via
+    #   -r requirements/base.txt
+    #   anyio
+    #   httpx2
+iniconfig==2.3.1
+    # via pytest
+librt==0.17.0
+    # via mypy
+mako==1.4.3
+    # via
+    #   -r requirements/base.txt
+    #   alembic
+markupsafe==3.0.4
+    # via
+    #   -r requirements/base.txt
+    #   mako
+mypy==1.20.2
+    # via -r requirements/dev.in
+mypy-extensions==1.2.0
+    # via
+    #   librt
+    #   mypy
+opentelemetry-api==1.46.2
+    # via
+    #   -r requirements/base.txt
+    #   fastapi
+packaging==26.4
+    # via pytest
+pathspec==1.1.1
+    # via mypy
+pillow==12.3.0
+    # via -r requirements/base.txt
+pluggy==1.7.0
+    # via
+    #   pytest
+    #   pytest-cov
+psycopg==3.3.10
+    # via -r requirements/base.txt
+psycopg-binary==3.3.10
+    # via -r requirements/base.txt
+pydantic==2.14.4
+    # via
+    #   -r requirements/base.txt
+    #   fastapi
+pydantic-core==2.50.5
+    # via
+    #   -r requirements/base.txt
+    #   pydantic
+pygments==2.21.0
+    # via pytest
+pytest==9.2.0
+    # via
+    #   -r requirements/dev.in
+    #   pytest-cov
+pytest-cov==7.1.0
+    # via -r requirements/dev.in
+python-multipart==0.0.36
+    # via -r requirements/base.txt
+redis==7.4.1
+    # via -r requirements/base.txt
+ruff==0.17.8
+    # via -r requirements/dev.in
+sqlalchemy==2.0.59
+    # via
+    #   -r requirements/base.txt
+    #   alembic
+starlette==1.10.0
+    # via
+    #   -r requirements/base.txt
+    #   fastapi
+truststore==0.10.5
+    # via
+    #   httpcore2
+    #   httpx2
+typing-extensions==4.16.0
+    # via
+    #   -r requirements/base.txt
+    #   alembic
+    #   anyio
+    #   fastapi
+    #   httpx2
+    #   mypy
+    #   opentelemetry-api
+    #   psycopg
+    #   pydantic
+    #   pydantic-core
+    #   sqlalchemy
+    #   starlette
+    #   typing-inspection
+typing-inspection==0.4.5
+    # via
+    #   -r requirements/base.txt
+    #   fastapi
+    #   pydantic
+uvicorn==0.58.0
+    # via -r requirements/base.txt
